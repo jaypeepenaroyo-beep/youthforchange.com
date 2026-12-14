@@ -1,0 +1,171 @@
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* TABLETS */
+
+@media (max-width: 992px) {
+
+    .site-header .container {
+        flex-wrap: wrap;
+    }
+
+    .main-navigation {
+        order: 3;
+        width: 100%;
+    }
+
+    .main-navigation ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .site-header .container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .main-navigation ul {
+        gap: 12px;
+    }
+
+    .main-navigation a {
+        font-size: 11px;
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+
+    .admin-login {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-section {
+        padding: 75px 0;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .introduction-section,
+    .information-section,
+    .legislative-section,
+    .sessions-section {
+        padding: 60px 0;
+    }
+
+    .information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .introduction-section h2,
+    .information-section h2,
+    .legislative-section h2,
+    .sessions-section h2 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+@media (max-width: 600px) {
+
+    .site-header .container {
+        position: relative;
+        justify-content: space-between;
+    }
+
+    .brand {
+        text-align: left;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-navigation {
+        display: none;
+        order: 4;
+        width: 100%;
+    }
+
+    .main-navigation.show {
+        display: block;
+    }
+
+    .main-navigation ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin-top: 15px;
+    }
+
+    .main-navigation li {
+        border-top: 1px solid rgba(255,255,255,0.12);
+        padding: 12px 0;
+    }
+
+    .main-navigation a::after {
+        display: none;
+    }
+
+    .header-actions {
+        order: 5;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .page-hero {
+        padding: 55px 0;
+        text-align: center;
+    }
+
+    .page-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-content {
+        padding: 50px 0;
+    }
+
+    .about-block h2 {
+        font-size: 23px;
+    }
+
+    .constitutional-reference {
+        padding: 20px;
+    }
+
+}

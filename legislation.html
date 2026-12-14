@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Legislative Business | Youth for Change</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/legislation.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+
+        <a href="../index.html" class="brand">
+            <span class="brand-name">YOUTH FOR CHANGE</span>
+            <span class="brand-subtitle">SENATE</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="mainNavigation">
+            ☰
+        </button>
+
+        <nav class="main-navigation" id="mainNavigation">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="leadership.html">Leadership</a>
+            <a href="senators.html">Senators</a>
+            <a href="committees.html">Committees</a>
+            <a href="secretariat.html">Secretariat</a>
+            <a href="legislation.html" class="active">Legislation</a>
+            <a href="../index.html#sessions">Sessions</a>
+        </nav>
+
+        <a href="../admin/login.html" class="admin-login">
+            Administrative Login
+        </a>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <p class="section-label">LEGISLATIVE INFORMATION SYSTEM</p>
+        <h1>Legislative Business</h1>
+        <p>
+            Access proposed measures, legislative records,
+            and the proceedings of the Senate of Youth for Change.
+        </p>
+    </section>
+
+    <section class="legislation-overview">
+
+        <div class="legislation-heading">
+            <div>
+                <p class="section-label">OFFICIAL LEGISLATIVE RECORDS</p>
+                <h2>Bills and Proposed Measures</h2>
+                <p>
+                    Browse the legislative proposals submitted
+                    for consideration by the Senate.
+                </p>
+            </div>
+
+            <div class="legislation-count">
+                <span id="totalBills">0</span>
+                <small>Registered Measures</small>
+            </div>
+        </div>
+
+        <div class="legislation-controls">
+
+            <div class="search-container">
+                <label for="billSearch">Search legislative records</label>
+                <input
+                    type="search"
+                    id="billSearch"
+                    placeholder="Search by bill number, title, or author..."
+                >
+            </div>
+
+            <div class="filter-container">
+                <label for="statusFilter">Filter by status</label>
+                <select id="statusFilter">
+                    <option value="all">All Statuses</option>
+                    <option value="Filed">Filed</option>
+                    <option value="Under Review">Under Review</option>
+                    <option value="For Deliberation">For Deliberation</option>
+                    <option value="Approved">Approved</option>
+                    <option value="Rejected">Rejected</option>
+                    <option value="Withdrawn">Withdrawn</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table class="legislation-table">
+
+                <thead>
+                    <tr>
+                        <th>Bill Number</th>
+                        <th>Title of Measure</th>
+                        <th>Author</th>
+                        <th>Date Filed</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="legislationTableBody">
+                    <!-- Records will be rendered by JavaScript -->
+                </tbody>
+
+            </table>
+
+            <div id="emptyState" class="empty-state">
+                <h3>No legislative records available</h3>
+                <p>
+                    There are currently no published measures
+                    matching your search.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="registry-disclaimer">
+            This registry is a public information interface.
+            Official legislative status is subject to confirmation
+            through the records of the Senate Secretariat.
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <h3>YOUTH FOR CHANGE</h3>
+    <p>The Light of Youth Leadership</p>
+    <p>© 2026 Youth for Change. All rights reserved.</p>
+</footer>
+
+<script src="../js/navigation.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/legislation.js"></script>
+
+</body>
+</html>
+<a href="legislation.html">Legislation</a>
+<li>
+    <a href="sessions.html"
+       class="active"
+       aria-current="page">
+        Sessions
+    </a>
+</li>

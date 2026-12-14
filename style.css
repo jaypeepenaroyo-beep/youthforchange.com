@@ -1,0 +1,428 @@
+
+/* =========================================
+   YFC SENATE WEBSITE
+   MAIN STYLESHEET
+========================================= */
+
+/* 1. COLOR VARIABLES */
+
+:root {
+    --navy: #102746;
+    --navy-light: #18395F;
+    --gold: #C9A44C;
+    --gold-light: #E2C778;
+    --white: #FFFFFF;
+    --silver: #D9DEE5;
+    --gray: #6B7280;
+    --light-gray: #F4F6F9;
+    --dark: #172334;
+
+    --font-main: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================
+   NAVIGATION FUNCTIONALITY
+========================================= */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 8px 13px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.main-navigation a {
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.main-navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--gold);
+    transition: width 0.3s ease;
+}
+
+.main-navigation a:hover::after {
+    width: 100%;
+}
+
+
+/* ACTIVE NAVIGATION LINK */
+
+.main-navigation a.active {
+    color: var(--gold-light);
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold-light);
+    outline-offset: 4px;
+}
+
+
+/* 2. GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--dark);
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* 3. HEADER */
+
+.site-header {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 18px 0;
+    border-bottom: 3px solid var(--gold);
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.brand a {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.brand-subtitle {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+
+/* 4. NAVIGATION */
+
+.main-navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.main-navigation a {
+    font-size: 13px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.main-navigation a:hover {
+    color: var(--gold-light);
+}
+
+
+/* 5. ADMIN LOGIN BUTTON */
+
+.admin-login {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.admin-login:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+
+/* 6. HERO SECTION */
+
+.hero-section {
+    background: linear-gradient(
+        110deg,
+        var(--navy),
+        var(--navy-light)
+    );
+
+    color: var(--white);
+    padding: 110px 0;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: var(--gold-light);
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    color: var(--silver);
+    margin-bottom: 30px;
+}
+
+
+/* 7. BUTTONS */
+
+.primary-button {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--navy);
+    padding: 13px 24px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+
+/* 8. INTRODUCTION SECTION */
+
+.introduction-section {
+    padding: 85px 0;
+    text-align: center;
+}
+
+.section-label {
+    color: #A17B2D;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.introduction-section h2,
+.information-section h2,
+.legislative-section h2,
+.sessions-section h2 {
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.introduction-section p:not(.section-label) {
+    max-width: 800px;
+    margin: auto;
+    color: var(--gray);
+}
+
+
+/* 9. INFORMATION CARDS */
+
+.information-section {
+    background-color: var(--light-gray);
+    padding: 85px 0;
+    text-align: center;
+}
+
+.information-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.information-card {
+    background-color: var(--white);
+    padding: 35px 25px;
+    text-align: left;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.information-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+}
+
+.information-card h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.information-card p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.information-card a,
+.introduction-section a {
+    color: #9B762B;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+
+/* 10. LEGISLATIVE AND SESSION SECTIONS */
+
+.legislative-section,
+.sessions-section {
+    padding: 85px 0;
+    text-align: center;
+}
+
+.sessions-section {
+    background-color: var(--light-gray);
+}
+
+.empty-state {
+    background-color: var(--white);
+    border: 1px solid var(--silver);
+    padding: 30px;
+    margin-top: 30px;
+    color: var(--gray);
+}
+
+
+/* 11. FOOTER */
+
+.site-footer {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 55px 0 20px;
+}
+
+.footer-brand h3 {
+    letter-spacing: 2px;
+}
+
+.footer-brand p {
+    color: var(--gold-light);
+    font-size: 13px;
+}
+
+.footer-information {
+    margin-top: 25px;
+    color: var(--silver);
+    font-size: 13px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: var(--silver);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   ABOUT THE SENATE
+========================================= */
+
+.page-hero {
+    background: linear-gradient(
+        110deg,
+        var(--navy),
+        var(--navy-light)
+    );
+
+    padding: 75px 0;
+    color: var(--white);
+}
+
+.page-hero h1 {
+    font-size: 44px;
+    margin: 12px 0;
+}
+
+.page-hero p:last-child {
+    color: var(--silver);
+    max-width: 650px;
+}
+
+.about-content {
+    padding: 75px 0;
+}
+
+.about-block {
+    max-width: 900px;
+    margin: 0 auto 65px;
+}
+
+.about-block h2 {
+    color: var(--navy);
+    font-size: 28px;
+    margin: 12px 0 20px;
+}
+
+.about-block p:not(.section-label) {
+    color: var(--gray);
+    margin-bottom: 15px;
+    line-height: 1.9;
+}
+
+.constitutional-list {
+    padding-left: 25px;
+    color: var(--gray);
+}
+
+.constitutional-list li {
+    padding: 9px 0;
+}
+
+.constitutional-reference {
+    background: var(--light-gray);
+    padding: 30px;
+    border-left: 4px solid var(--gold);
+}

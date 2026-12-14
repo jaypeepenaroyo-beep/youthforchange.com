@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Senate Resolutions | Youth for Change</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/resolutions.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-container">
+
+        <a href="../index.html" class="brand">
+            <span class="brand-name">YOUTH FOR CHANGE</span>
+            <span class="brand-subtitle">SENATE</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="mainNavigation">
+            ☰
+        </button>
+
+        <nav class="main-navigation" id="mainNavigation">
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="leadership.html">Leadership</a>
+            <a href="senators.html">Senators</a>
+            <a href="committees.html">Committees</a>
+            <a href="secretariat.html">Secretariat</a>
+            <a href="legislation.html">Bills</a>
+            <a href="resolutions.html" class="active">Resolutions</a>
+            <a href="../index.html#sessions">Sessions</a>
+        </nav>
+
+        <a href="../admin/login.html" class="admin-login">
+            Administrative Login
+        </a>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <p class="section-label">LEGISLATIVE RECORDS</p>
+        <h1>Senate Resolutions</h1>
+        <p>
+            An official public registry of resolutions introduced,
+            considered, and acted upon by the Senate of Youth for Change.
+        </p>
+    </section>
+
+    <section class="resolution-overview">
+
+        <div class="resolution-heading">
+            <div>
+                <p class="section-label">OFFICIAL SENATE DOCUMENTATION</p>
+                <h2>Resolution Registry</h2>
+                <p>
+                    Search and review the Senate's published
+                    resolutions and their recorded status.
+                </p>
+            </div>
+
+            <div class="resolution-count">
+                <span id="totalResolutions">0</span>
+                <small>Registered Resolutions</small>
+            </div>
+        </div>
+
+        <div class="resolution-controls">
+
+            <div>
+                <label for="resolutionSearch">Search resolutions</label>
+                <input
+                    type="search"
+                    id="resolutionSearch"
+                    placeholder="Search by number, title, or author..."
+                >
+            </div>
+
+            <div>
+                <label for="resolutionStatus">Filter by status</label>
+                <select id="resolutionStatus">
+                    <option value="all">All Statuses</option>
+                    <option value="Filed">Filed</option>
+                    <option value="Under Review">Under Review</option>
+                    <option value="For Deliberation">For Deliberation</option>
+                    <option value="Adopted">Adopted</option>
+                    <option value="Rejected">Rejected</option>
+                    <option value="Withdrawn">Withdrawn</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="resolution-table-wrapper">
+
+            <table class="resolution-table">
+                <thead>
+                    <tr>
+                        <th>Resolution Number</th>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Date Filed</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="resolutionTableBody">
+                </tbody>
+            </table>
+
+            <div id="resolutionEmptyState" class="resolution-empty">
+                <h3>No resolutions available</h3>
+                <p>
+                    There are currently no published resolutions
+                    matching your search.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="resolution-disclaimer">
+            Only resolutions officially recorded and authorized
+            for publication by the Senate Secretariat should appear
+            in this registry.
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <h3>YOUTH FOR CHANGE</h3>
+    <p>The Light of Youth Leadership</p>
+    <p>© 2026 Youth for Change. All rights reserved.</p>
+</footer>
+
+<script src="../js/navigation.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/resolutions.js"></script>
+
+<li>
+    <a href="sessions.html"
+       class="active"
+       aria-current="page">
+        Sessions
+    </a>
+</li>
+
+<li>
+    <a href="archives.html" class="active" aria-current="page">
+        Archives
+    </a>
+</li>
+
+</body>
+</html>
+<a href="resolutions.html">Resolutions</a>

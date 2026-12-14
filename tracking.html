@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Legislative Tracking | Youth for Change</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/tracking.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+    <div class="container">
+
+        <div class="brand">
+            <a href="../index.html">
+                <span class="brand-name">YOUTH FOR CHANGE</span>
+                <span class="brand-subtitle">THE LIGHT OF YOUTH LEADERSHIP</span>
+            </a>
+        </div>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNavigation">
+            ☰
+        </button>
+
+        <nav class="main-navigation" id="mainNavigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About the Senate</a></li>
+                <li><a href="leadership.html">Leadership</a></li>
+                <li><a href="senators.html">Senators</a></li>
+                <li><a href="committees.html">Committees</a></li>
+                <li><a href="secretariat.html">Secretariat</a></li>
+                <li><a href="legislation.html">Legislation</a></li>
+                <li><a href="resolutions.html">Resolutions</a></li>
+                <li><a href="../index.html#sessions">Sessions</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="../admin/login.html" class="admin-login">
+                Administrative Login
+            </a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- ================= PAGE HERO ================= -->
+<section class="tracking-hero">
+    <div class="container">
+        <span class="section-label">LEGISLATIVE INFORMATION SYSTEM</span>
+
+        <h1>Legislative Tracking</h1>
+
+        <p>
+            Monitor the recorded progress and official actions concerning
+            bills and proposed measures before the Senate of Youth for Change.
+        </p>
+    </div>
+</section>
+
+
+<!-- ================= TRACKING CONTENT ================= -->
+<main class="tracking-section">
+    <div class="container">
+
+        <!-- SEARCH -->
+        <section class="tracking-search">
+            <div class="tracking-heading">
+                <h2>Track a Legislative Measure</h2>
+                <p>
+                    Enter a bill number or title to find its available
+                    legislative records.
+                </p>
+            </div>
+
+            <form id="trackingForm" class="tracking-form">
+                <label for="trackingSearch">
+                    Bill Number or Title
+                </label>
+
+                <div class="tracking-input-group">
+                    <input
+                        type="search"
+                        id="trackingSearch"
+                        placeholder="Example: SB-001 or proposed measure title"
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit">
+                        Search
+                    </button>
+                </div>
+            </form>
+        </section>
+
+
+        <!-- SEARCH MESSAGE -->
+        <div
+            id="trackingMessage"
+            class="tracking-message"
+            role="status"
+            aria-live="polite">
+            Enter a bill number or title to begin tracking.
+        </div>
+
+
+        <!-- RESULT -->
+        <section
+            id="trackingResult"
+            class="tracking-result"
+            hidden>
+
+            <div class="result-header">
+                <div>
+                    <span class="section-label">LEGISLATIVE RECORD</span>
+                    <h2 id="resultTitle"></h2>
+                    <p id="resultNumber"></p>
+                </div>
+
+                <span id="resultStatus" class="status-label"></span>
+            </div>
+
+            <div class="result-details">
+                <div>
+                    <span>Author</span>
+                    <strong id="resultAuthor"></strong>
+                </div>
+
+                <div>
+                    <span>Date Filed</span>
+                    <strong id="resultDate"></strong>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <h3>Legislative History</h3>
+
+                <div id="timeline" class="timeline"></div>
+            </div>
+
+        </section>
+
+
+        <!-- EMPTY STATE -->
+        <section id="trackingEmpty" class="tracking-empty">
+            <div class="empty-icon">⌕</div>
+
+            <h3>No Legislative Record Selected</h3>
+
+            <p>
+                Search using a bill number or title. Available records
+                and their verified legislative history will appear here.
+            </p>
+        </section>
+
+
+        <!-- INFORMATION NOTICE -->
+        <section class="tracking-notice">
+            <h3>Important Notice</h3>
+
+            <p>
+                Legislative tracking information is based on records
+                officially verified and published by the Senate Secretariat.
+                The display of a legislative action does not independently
+                establish its legal effect or enactment.
+            </p>
+        </section>
+
+    </div>
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+    <div class="container">
+        <p>
+            &copy; 2026 Youth for Change.
+            The Light of Youth Leadership.
+        </p>
+    </div>
+</footer>
+
+
+<script src="../js/navigation.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/tracking.js"></script>
+
+<li>
+    <a href="tracking.html" class="active" aria-current="page">
+        Legislative Tracking
+    </a>
+</li>
+
+<li>
+    <a href="sessions.html"
+       class="active"
+       aria-current="page">
+        Sessions
+    </a>
+</li>
+
+<li>
+    <a href="archives.html" class="active" aria-current="page">
+        Archives
+    </a>
+</li>
+
+
+</body>
+</html>

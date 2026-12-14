@@ -1,0 +1,108 @@
+
+.committee-intro {
+    max-width: 900px;
+    margin: 65px auto 35px;
+    padding: 0 25px;
+}
+
+.committee-intro h2 {
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.committee-intro > p:last-child {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+.committee-directory {
+    max-width: 1150px;
+    margin: 35px auto 70px;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.committee-card {
+    background: var(--white);
+    padding: 28px;
+    border: 1px solid var(--silver);
+    border-left: 4px solid var(--gold);
+    border-radius: 7px;
+    box-shadow: 0 5px 16px rgba(16, 39, 70, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.committee-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(16, 39, 70, 0.1);
+}
+
+.committee-number {
+    color: var(--gold);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.committee-icon {
+    width: 55px;
+    height: 55px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    background: var(--navy);
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.committee-card h3 {
+    color: var(--navy);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.committee-card p {
+    color: var(--gray);
+    line-height: 1.8;
+    font-size: 0.92rem;
+}
+
+.committee-note {
+    max-width: 1100px;
+    margin: 0 auto 70px;
+    padding: 35px;
+    background: #f3f5f8;
+    border-left: 4px solid var(--gold);
+}
+
+.committee-note h2 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.committee-note p {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .committee-directory {
+        grid-template-columns: 1fr;
+    }
+
+    .committee-intro {
+        margin-top: 40px;
+    }
+
+    .committee-note {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 25px;
+    }
+}

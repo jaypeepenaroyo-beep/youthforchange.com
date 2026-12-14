@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | YFC Senate</title>
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="admin-sidebar" id="adminSidebar">
+
+            <div class="sidebar-brand">
+                <h2>YFC SENATE</h2>
+                <p>ADMINISTRATION</p>
+            </div>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">SA</div>
+                <div>
+                    <h4>System Administrator</h4>
+                    <span>Super Administrator</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-navigation">
+
+                <p class="nav-heading">MAIN MENU</p>
+
+                <a href="dashboard.html" class="sidebar-link active">
+                    Dashboard
+                </a>
+
+                <p class="nav-heading">CONTENT MANAGEMENT</p>
+
+                <a href="#">Senators</a>
+                <a href="#">Committees</a>
+                <a href="#">Legislative Records</a>
+                <a href="#">Sessions and Proceedings</a>
+                <a href="#">Publications</a>
+                <a href="#">Announcements</a>
+
+                <p class="nav-heading">ADMINISTRATION</p>
+
+                <a href="#">User Accounts</a>
+                <a href="#">Roles and Permissions</a>
+                <a href="#">Activity Logs</a>
+                <a href="#">Website Settings</a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="../index.html">← Return to Public Website</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+        <main class="admin-main">
+
+            <!-- TOPBAR -->
+            <header class="admin-topbar">
+
+                <button id="sidebarToggle" class="sidebar-toggle"
+                        aria-label="Toggle sidebar"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Administrative Dashboard</h2>
+                    <p>Senate of Youth for Change</p>
+                </div>
+
+                <div class="admin-topbar-actions">
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD CONTENT -->
+            <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <div>
+                        <p class="dashboard-label">
+                            ADMINISTRATIVE CONTROL CENTER
+                        </p>
+
+                        <h1>Welcome, Administrator.</h1>
+
+                        <p>
+                            Manage the Senate's institutional information,
+                            legislative records, and website operations.
+                        </p>
+                    </div>
+                </div>
+
+
+                <!-- SUMMARY CARDS -->
+                <div class="dashboard-grid">
+
+                    <article class="dashboard-card">
+                        <span>Senators</span>
+                        <h2>24</h2>
+                        <p>Constitutional membership</p>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <span>Committees</span>
+                        <h2>10</h2>
+                        <p>Constitutionally established</p>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <span>Legislative Records</span>
+                        <h2>--</h2>
+                        <p>Records to be integrated</p>
+                    </article>
+
+                    <article class="dashboard-card">
+                        <span>Administrative Users</span>
+                        <h2>--</h2>
+                        <p>Account system not yet connected</p>
+                    </article>
+
+                </div>
+
+
+                <!-- QUICK ACCESS -->
+                <section class="dashboard-panel">
+
+                    <h2>Administrative Functions</h2>
+
+                    <div class="quick-access-grid">
+
+                        <a href="#" class="quick-access-card">
+                            <h3>Senator Management</h3>
+                            <p>Manage senator profiles and information.</p>
+                        </a>
+
+                        <a href="#" class="quick-access-card">
+                            <h3>Committee Management</h3>
+                            <p>Manage committee membership and records.</p>
+                        </a>
+
+                        <a href="#" class="quick-access-card">
+                            <h3>Legislative Management</h3>
+                            <p>Manage bills, resolutions, and measures.</p>
+                        </a>
+
+                        <a href="#" class="quick-access-card">
+                            <h3>Session Management</h3>
+                            <p>Manage session schedules and proceedings.</p>
+                        </a>
+
+                        <a href="#" class="quick-access-card">
+                            <h3>User Administration</h3>
+                            <p>Manage accounts and access permissions.</p>
+                        </a>
+
+                        <a href="#" class="quick-access-card">
+                            <h3>Website Settings</h3>
+                            <p>Manage institutional website settings.</p>
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SYSTEM STATUS -->
+                <section class="dashboard-panel">
+
+                    <h2>System Information</h2>
+
+                    <div class="system-status">
+                        <div>
+                            <span>Website Interface</span>
+                            <strong>Prototype</strong>
+                        </div>
+
+                        <div>
+                            <span>Database Connection</span>
+                            <strong>Not Connected</strong>
+                        </div>
+
+                        <div>
+                            <span>Authentication</span>
+                            <strong>Not Implemented</strong>
+                        </div>
+
+                        <div>
+                            <span>Access Control</span>
+                            <strong>Pending Implementation</strong>
+                        </div>
+                    </div>
+
+                </section>
+
+            </section>
+
+            <footer class="admin-footer">
+                YFC Senate Administrative System | 2026
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>

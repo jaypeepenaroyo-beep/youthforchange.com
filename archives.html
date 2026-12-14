@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Senate Archives | Youth for Change</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/archives.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+    <div class="container">
+
+        <div class="brand">
+            <a href="../index.html">
+                <span class="brand-name">YOUTH FOR CHANGE</span>
+                <span class="brand-subtitle">THE LIGHT OF YOUTH LEADERSHIP</span>
+            </a>
+        </div>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNavigation">
+            ☰
+        </button>
+
+        <nav class="main-navigation" id="mainNavigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About the Senate</a></li>
+                <li><a href="leadership.html">Leadership</a></li>
+                <li><a href="senators.html">Senators</a></li>
+                <li><a href="committees.html">Committees</a></li>
+                <li><a href="secretariat.html">Secretariat</a></li>
+                <li><a href="legislation.html">Legislation</a></li>
+                <li><a href="resolutions.html">Resolutions</a></li>
+                <li><a href="tracking.html">Legislative Tracking</a></li>
+                <li><a href="sessions.html">Sessions</a></li>
+                <li>
+                    <a href="archives.html" class="active" aria-current="page">
+                        Archives
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="../admin/login.html" class="admin-login">
+                Administrative Login
+            </a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- ================= PAGE HERO ================= -->
+<section class="archives-hero">
+    <div class="container">
+
+        <span class="section-label">OFFICIAL SENATE PUBLICATIONS</span>
+
+        <h1>Senate Archives</h1>
+
+        <p>
+            A centralized repository of publicly released legislative
+            documents, committee reports, session records, and official
+            publications of the Senate of Youth for Change.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="archives-section">
+    <div class="container">
+
+        <!-- ARCHIVE INTRODUCTION -->
+        <section class="archive-introduction">
+            <h2>Document Repository</h2>
+
+            <p>
+                Browse and search official documents released for public
+                access. Documents are organized according to their
+                institutional classification and publication details.
+            </p>
+        </section>
+
+
+        <!-- ARCHIVE STATISTICS -->
+        <section class="archive-statistics">
+
+            <div class="archive-stat-card">
+                <span class="stat-label">Total Documents</span>
+                <strong id="totalDocuments">0</strong>
+            </div>
+
+            <div class="archive-stat-card">
+                <span class="stat-label">Committee Reports</span>
+                <strong id="totalCommitteeReports">0</strong>
+            </div>
+
+            <div class="archive-stat-card">
+                <span class="stat-label">Legislative Documents</span>
+                <strong id="totalLegislativeDocuments">0</strong>
+            </div>
+
+            <div class="archive-stat-card">
+                <span class="stat-label">Session Records</span>
+                <strong id="totalSessionRecords">0</strong>
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH AND FILTER -->
+        <section class="archive-controls">
+
+            <div class="archive-search">
+                <label for="archiveSearch">Search Documents</label>
+
+                <input
+                    type="search"
+                    id="archiveSearch"
+                    placeholder="Search by title, reference number, or keyword..."
+                    autocomplete="off">
+            </div>
+
+            <div class="archive-filter">
+                <label for="archiveCategory">Document Category</label>
+
+                <select id="archiveCategory">
+                    <option value="all">All Categories</option>
+                    <option value="committee">Committee Reports</option>
+                    <option value="bill">Bills and Proposed Measures</option>
+                    <option value="resolution">Senate Resolutions</option>
+                    <option value="session">Session Records and Minutes</option>
+                    <option value="publication">Other Official Publications</option>
+                </select>
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENT RESULTS -->
+        <section class="archive-results">
+
+            <div class="archive-results-header">
+                <div>
+                    <span class="section-label">PUBLIC RECORDS</span>
+                    <h2>Available Documents</h2>
+                </div>
+
+                <span id="archiveResultCount">0 documents</span>
+            </div>
+
+
+            <div id="archiveDocumentList" class="archive-document-list">
+
+                <!-- Documents will be rendered through JavaScript -->
+
+            </div>
+
+
+            <div id="archiveEmptyState" class="archive-empty">
+                <div class="archive-empty-icon">▤</div>
+
+                <h3>No Documents Available</h3>
+
+                <p>
+                    There are currently no publicly released documents
+                    matching your search or selected category.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENT CLASSIFICATION -->
+        <section class="archive-classification">
+
+            <div class="section-heading">
+                <span class="section-label">REPOSITORY GUIDE</span>
+                <h2>Document Classifications</h2>
+
+                <p>
+                    Documents are grouped according to their institutional
+                    purpose and nature.
+                </p>
+            </div>
+
+            <div class="classification-grid">
+
+                <article class="classification-card">
+                    <h3>Committee Reports</h3>
+                    <p>
+                        Reports and publications issued by Senate committees
+                        within their respective responsibilities.
+                    </p>
+                </article>
+
+                <article class="classification-card">
+                    <h3>Bills and Proposed Measures</h3>
+                    <p>
+                        Publicly released copies of legislative proposals
+                        and related documents.
+                    </p>
+                </article>
+
+                <article class="classification-card">
+                    <h3>Senate Resolutions</h3>
+                    <p>
+                        Officially released Senate resolutions and
+                        associated publications.
+                    </p>
+                </article>
+
+                <article class="classification-card">
+                    <h3>Session Records and Minutes</h3>
+                    <p>
+                        Publicly releasable records and documentation
+                        concerning Senate sessions.
+                    </p>
+                </article>
+
+                <article class="classification-card">
+                    <h3>Other Official Publications</h3>
+                    <p>
+                        Other institutional documents authorized for
+                        public dissemination.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PUBLIC ACCESS NOTICE -->
+        <section class="archive-notice">
+            <h3>Public Access and Confidentiality</h3>
+
+            <p>
+                The availability of a document in this repository indicates
+                that it has been designated for public release. Restricted,
+                confidential, privileged, or otherwise protected institutional
+                records are not included in this public archive.
+            </p>
+        </section>
+
+    </div>
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+    <div class="container">
+        <p>
+            &copy; 2026 Youth for Change.
+            The Light of Youth Leadership.
+        </p>
+    </div>
+</footer>
+
+
+<script src="../js/navigation.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/archives.js"></script>
+
+</body>
+</html>

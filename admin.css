@@ -1,0 +1,383 @@
+
+/* =========================================
+   YFC SENATE ADMINISTRATIVE SYSTEM
+========================================= */
+
+:root {
+    --admin-navy: #102746;
+    --admin-gold: #C9A44C;
+    --admin-white: #FFFFFF;
+    --admin-background: #F3F5F8;
+    --admin-text: #263445;
+    --admin-muted: #7A8492;
+    --admin-border: #E2E6EC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--admin-background);
+    color: var(--admin-text);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* SIDEBAR */
+
+.admin-sidebar {
+    width: 265px;
+    background: var(--admin-navy);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    padding: 27px 22px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.sidebar-brand h2 {
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+.sidebar-brand p {
+    color: var(--admin-gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.profile-avatar {
+    background: var(--admin-gold);
+    color: var(--admin-navy);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.sidebar-profile h4 {
+    font-size: 12px;
+}
+
+.sidebar-profile span {
+    font-size: 10px;
+    color: #D9DEE5;
+}
+
+.sidebar-navigation {
+    padding: 20px 12px;
+    flex: 1;
+}
+
+.nav-heading {
+    color: var(--admin-gold);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin: 20px 10px 10px;
+}
+
+.sidebar-navigation a {
+    display: block;
+    padding: 11px 13px;
+    margin: 3px 0;
+    font-size: 13px;
+    border-radius: 5px;
+    color: #D9DEE5;
+    transition: 0.2s;
+}
+
+.sidebar-navigation a:hover,
+.sidebar-navigation a.active {
+    background: rgba(255,255,255,0.12);
+    color: white;
+    border-left: 3px solid var(--admin-gold);
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    font-size: 12px;
+    color: var(--admin-gold);
+}
+
+
+/* MAIN AREA */
+
+.admin-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-topbar {
+    background: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.admin-topbar h2 {
+    font-size: 18px;
+    color: var(--admin-navy);
+}
+
+.admin-topbar p {
+    font-size: 12px;
+    color: var(--admin-muted);
+}
+
+.admin-topbar-actions {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.sidebar-toggle {
+    display: none;
+    background: var(--admin-navy);
+    color: white;
+    border: none;
+    padding: 9px 12px;
+    cursor: pointer;
+}
+
+
+/* DASHBOARD CONTENT */
+
+.dashboard-content {
+    padding: 35px;
+}
+
+.welcome-section {
+    margin-bottom: 30px;
+}
+
+.dashboard-label {
+    color: #98752F;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.welcome-section h1 {
+    color: var(--admin-navy);
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.welcome-section p:last-child {
+    color: var(--admin-muted);
+    font-size: 14px;
+}
+
+
+/* SUMMARY CARDS */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    background: white;
+    border: 1px solid var(--admin-border);
+    border-top: 3px solid var(--admin-gold);
+    border-radius: 7px;
+    padding: 22px;
+}
+
+.dashboard-card span {
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.dashboard-card h2 {
+    color: var(--admin-navy);
+    font-size: 30px;
+    margin: 12px 0 5px;
+}
+
+.dashboard-card p {
+    font-size: 11px;
+    color: var(--admin-muted);
+}
+
+
+/* DASHBOARD PANELS */
+
+.dashboard-panel {
+    background: white;
+    border: 1px solid var(--admin-border);
+    border-radius: 7px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.dashboard-panel h2 {
+    color: var(--admin-navy);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.quick-access-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.quick-access-card {
+    padding: 20px;
+    border: 1px solid var(--admin-border);
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.quick-access-card:hover {
+    border-color: var(--admin-gold);
+    transform: translateY(-3px);
+}
+
+.quick-access-card h3 {
+    color: var(--admin-navy);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.quick-access-card p {
+    color: var(--admin-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* SYSTEM INFORMATION */
+
+.system-status div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--admin-border);
+    font-size: 12px;
+}
+
+.system-status div:last-child {
+    border-bottom: none;
+}
+
+.system-status span {
+    color: var(--admin-muted);
+}
+
+.system-status strong {
+    color: var(--admin-navy);
+    text-align: right;
+}
+
+
+/* FOOTER */
+
+.admin-footer {
+    padding: 20px 30px;
+    border-top: 1px solid var(--admin-border);
+    color: var(--admin-muted);
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .quick-access-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .admin-layout {
+        display: block;
+    }
+
+    .admin-sidebar {
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        bottom: 0;
+        left: -280px;
+        width: 265px;
+        overflow-y: auto;
+        transition: left 0.3s ease;
+    }
+
+    .admin-sidebar.open {
+        left: 0;
+    }
+
+    .sidebar-toggle {
+        display: block;
+        margin-right: 12px;
+    }
+
+    .admin-topbar {
+        justify-content: flex-start;
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .admin-topbar h2 {
+        font-size: 15px;
+    }
+
+    .admin-topbar-actions {
+        display: none;
+    }
+
+    .dashboard-content {
+        padding: 20px 15px;
+    }
+
+    .dashboard-grid,
+    .quick-access-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+}

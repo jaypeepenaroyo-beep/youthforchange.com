@@ -1,0 +1,162 @@
+
+.senator-overview {
+    max-width: 1150px;
+    margin: 65px auto;
+    padding: 0 25px;
+}
+
+.overview-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.overview-heading h2 {
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.overview-heading p:not(.section-label) {
+    color: var(--gray);
+    line-height: 1.7;
+}
+
+.seat-counter {
+    min-width: 150px;
+    padding: 20px;
+    text-align: center;
+    background: var(--navy);
+    border-bottom: 4px solid var(--gold);
+    border-radius: 6px;
+    color: white;
+}
+
+.counter-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.counter-label {
+    font-size: 0.8rem;
+}
+
+.senator-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.senator-card {
+    padding: 22px 18px;
+    text-align: center;
+    border: 1px solid var(--silver);
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 4px 14px rgba(16, 39, 70, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.senator-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(16, 39, 70, 0.1);
+}
+
+.seat-number {
+    display: block;
+    color: var(--gold);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.senator-placeholder {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    border-radius: 50%;
+    background: #edf0f4;
+    border: 2px solid var(--gold);
+    color: var(--navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.senator-card h3 {
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+.senator-card p {
+    color: var(--gray);
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.seat-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #edf0f4;
+    color: #586575;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.senator-information {
+    max-width: 1100px;
+    margin: 0 auto 70px;
+    padding: 35px;
+    background: #f3f5f8;
+    border-left: 4px solid var(--gold);
+}
+
+.senator-information h2 {
+    color: var(--navy);
+    margin-bottom: 12px;
+}
+
+.senator-information p {
+    color: var(--gray);
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .senator-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .senator-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .overview-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .seat-counter {
+        width: 100%;
+    }
+
+    .senator-information {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 25px;
+    }
+}
+
+@media (max-width: 380px) {
+    .senator-grid {
+        grid-template-columns: 1fr;
+    }
+}

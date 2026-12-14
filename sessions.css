@@ -1,0 +1,411 @@
+
+/* =========================================
+   SENATE SESSIONS
+========================================= */
+
+.sessions-hero {
+    background: #102746;
+    color: #ffffff;
+    padding: 75px 0;
+    text-align: center;
+}
+
+.sessions-hero .section-label {
+    color: #c9a44c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.sessions-hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.sessions-hero p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #d9dee5;
+    line-height: 1.7;
+}
+
+.sessions-section {
+    padding: 60px 0;
+}
+
+.sessions-block {
+    margin-bottom: 65px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading .section-label {
+    color: #b18b35;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+    color: #102746;
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: #687586;
+    line-height: 1.6;
+}
+
+/* EMPTY STATES */
+
+.sessions-empty {
+    padding: 30px;
+    text-align: center;
+    background: #f8f9fb;
+    border: 1px dashed #cbd2dc;
+    border-radius: 8px;
+    color: #687586;
+}
+
+/* UPCOMING SESSIONS */
+
+.upcoming-sessions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.upcoming-session-card {
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e6eb;
+    border-left: 4px solid #c9a44c;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(16, 39, 70, 0.05);
+}
+
+.upcoming-session-card h3 {
+    color: #102746;
+    margin-bottom: 12px;
+}
+
+.upcoming-session-card p {
+    color: #687586;
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+.upcoming-session-card button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #102746;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.upcoming-session-card button:hover {
+    background: #1b3c65;
+}
+
+/* CALENDAR */
+
+.calendar-container {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e6eb;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(16, 39, 70, 0.05);
+}
+
+.calendar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.calendar-header h3 {
+    color: #102746;
+    font-size: 21px;
+}
+
+.calendar-header button {
+    width: 40px;
+    height: 40px;
+    background: #102746;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.calendar-header button:hover {
+    background: #1b3c65;
+}
+
+.calendar-weekdays,
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.calendar-weekdays {
+    margin-bottom: 10px;
+}
+
+.calendar-weekdays span {
+    padding: 10px 0;
+    text-align: center;
+    color: #687586;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.calendar-day {
+    min-height: 75px;
+    padding: 10px;
+    background: #f8f9fb;
+    border: 1px solid #edf0f3;
+    border-radius: 5px;
+    color: #102746;
+    text-align: left;
+}
+
+button.calendar-day {
+    width: 100%;
+    font: inherit;
+    cursor: pointer;
+}
+
+button.calendar-day:hover {
+    border-color: #c9a44c;
+    background: #fffaf0;
+}
+
+.calendar-day.empty {
+    background: transparent;
+    border-color: transparent;
+}
+
+.calendar-day.today {
+    border: 2px solid #102746;
+    font-weight: 700;
+}
+
+.calendar-day.has-session {
+    background: #fff7e6;
+    border-color: #c9a44c;
+}
+
+.calendar-day.selected {
+    background: #102746;
+    color: #ffffff;
+    border-color: #102746;
+}
+
+.calendar-day .day-number {
+    display: block;
+    font-size: 14px;
+}
+
+.calendar-day .session-indicator {
+    display: block;
+    margin-top: 7px;
+    color: #9a7424;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.calendar-day.selected .session-indicator {
+    color: #f5d98e;
+}
+
+.calendar-legend {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    color: #687586;
+    font-size: 12px;
+}
+
+.legend-dot {
+    width: 10px;
+    height: 10px;
+    background: #c9a44c;
+    border-radius: 50%;
+}
+
+/* SELECTED SESSION */
+
+.selected-session {
+    margin: 40px 0 65px;
+}
+
+.session-detail-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e6eb;
+    border-radius: 8px;
+}
+
+.session-detail-card > p {
+    margin: 10px 0;
+    color: #687586;
+}
+
+.session-detail-card strong {
+    color: #102746;
+}
+
+.agenda-content {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e6eb;
+}
+
+.agenda-content h3 {
+    color: #102746;
+    margin-bottom: 15px;
+}
+
+.agenda-content ul {
+    padding-left: 22px;
+    color: #687586;
+    line-height: 1.8;
+}
+
+/* PUBLISHED AGENDAS */
+
+.published-agendas {
+    display: grid;
+    gap: 15px;
+}
+
+.agenda-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e2e6eb;
+    border-radius: 8px;
+}
+
+.agenda-card h3 {
+    color: #102746;
+    margin-bottom: 7px;
+}
+
+.agenda-card p {
+    color: #687586;
+    font-size: 13px;
+}
+
+.agenda-card a {
+    color: #102746;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.agenda-card a:hover {
+    color: #a47d2b;
+}
+
+/* SESSION NOTICES */
+
+.session-notices {
+    display: grid;
+    gap: 15px;
+}
+
+.session-notice-card {
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e2e6eb;
+    border-left: 4px solid #c9a44c;
+    border-radius: 6px;
+}
+
+.session-notice-card h3 {
+    color: #102746;
+    margin-bottom: 8px;
+}
+
+.session-notice-card p {
+    color: #687586;
+    line-height: 1.6;
+}
+
+.session-notice-card time {
+    display: block;
+    margin-top: 10px;
+    color: #8a94a2;
+    font-size: 12px;
+}
+
+/* OFFICIAL NOTICE */
+
+.sessions-notice {
+    padding: 25px;
+    background: #f5f6f8;
+    border-left: 4px solid #c9a44c;
+    border-radius: 5px;
+}
+
+.sessions-notice h3 {
+    color: #102746;
+    margin-bottom: 8px;
+}
+
+.sessions-notice p {
+    color: #687586;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .sessions-hero {
+        padding: 55px 20px;
+    }
+
+    .sessions-hero h1 {
+        font-size: 32px;
+    }
+
+    .calendar-container {
+        padding: 15px;
+    }
+
+    .calendar-weekdays,
+    .calendar-days {
+        gap: 3px;
+    }
+
+    .calendar-day {
+        min-height: 52px;
+        padding: 5px;
+    }
+
+    .calendar-day .session-indicator {
+        font-size: 8px;
+    }
+
+    .calendar-weekdays span {
+        font-size: 11px;
+    }
+
+    .agenda-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

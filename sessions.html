@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Senate Sessions | Youth for Change</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/sessions.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+    <div class="container">
+
+        <div class="brand">
+            <a href="../index.html">
+                <span class="brand-name">YOUTH FOR CHANGE</span>
+                <span class="brand-subtitle">THE LIGHT OF YOUTH LEADERSHIP</span>
+            </a>
+        </div>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNavigation">
+            ☰
+        </button>
+
+        <nav class="main-navigation" id="mainNavigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About the Senate</a></li>
+                <li><a href="leadership.html">Leadership</a></li>
+                <li><a href="senators.html">Senators</a></li>
+                <li><a href="committees.html">Committees</a></li>
+                <li><a href="secretariat.html">Secretariat</a></li>
+                <li><a href="legislation.html">Legislation</a></li>
+                <li><a href="resolutions.html">Resolutions</a></li>
+                <li>
+                    <a href="tracking.html">Legislative Tracking</a>
+                </li>
+                <li>
+                    <a href="sessions.html" class="active" aria-current="page">
+                        Sessions
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="../admin/login.html" class="admin-login">
+                Administrative Login
+            </a>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- ================= PAGE HERO ================= -->
+<section class="sessions-hero">
+    <div class="container">
+        <span class="section-label">SENATE PROCEEDINGS</span>
+
+        <h1>Sessions and Agendas</h1>
+
+        <p>
+            Access published Senate session schedules, agendas,
+            official notices, and related proceedings.
+        </p>
+    </div>
+</section>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+<main class="sessions-section">
+    <div class="container">
+
+        <!-- UPCOMING SESSIONS -->
+        <section class="sessions-block">
+            <div class="section-heading">
+                <span class="section-label">SCHEDULE</span>
+                <h2>Upcoming Sessions</h2>
+                <p>
+                    View officially published schedules of Senate sessions.
+                </p>
+            </div>
+
+            <div id="upcomingSessions" class="upcoming-sessions">
+                <div class="sessions-empty">
+                    No upcoming sessions have been published.
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SESSION CALENDAR -->
+        <section class="sessions-block">
+            <div class="section-heading">
+                <span class="section-label">CALENDAR</span>
+                <h2>Session Calendar</h2>
+                <p>
+                    Browse the calendar for scheduled Senate sessions.
+                </p>
+            </div>
+
+            <div class="calendar-container">
+
+                <div class="calendar-header">
+                    <button
+                        type="button"
+                        id="previousMonth"
+                        aria-label="Previous month">
+                        &larr;
+                    </button>
+
+                    <h3 id="calendarMonth" aria-live="polite"></h3>
+
+                    <button
+                        type="button"
+                        id="nextMonth"
+                        aria-label="Next month">
+                        &rarr;
+                    </button>
+                </div>
+
+                <div class="calendar-weekdays">
+                    <span>Sun</span>
+                    <span>Mon</span>
+                    <span>Tue</span>
+                    <span>Wed</span>
+                    <span>Thu</span>
+                    <span>Fri</span>
+                    <span>Sat</span>
+                </div>
+
+                <div
+                    id="calendarDays"
+                    class="calendar-days"
+                    aria-label="Session calendar">
+                </div>
+
+                <p class="calendar-legend">
+                    <span class="legend-dot"></span>
+                    Scheduled session
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- SELECTED SESSION -->
+        <section id="selectedSession" class="selected-session" hidden>
+            <div class="section-heading">
+                <span class="section-label">SESSION DETAILS</span>
+                <h2 id="selectedSessionTitle"></h2>
+            </div>
+
+            <div class="session-detail-card">
+                <p>
+                    <strong>Date:</strong>
+                    <span id="selectedSessionDate"></span>
+                </p>
+
+                <p>
+                    <strong>Time:</strong>
+                    <span id="selectedSessionTime"></span>
+                </p>
+
+                <p>
+                    <strong>Venue:</strong>
+                    <span id="selectedSessionVenue"></span>
+                </p>
+
+                <div class="agenda-content">
+                    <h3>Published Agenda</h3>
+                    <ul id="selectedSessionAgenda"></ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SESSION AGENDAS -->
+        <section class="sessions-block">
+            <div class="section-heading">
+                <span class="section-label">DOCUMENTS</span>
+                <h2>Published Session Agendas</h2>
+                <p>
+                    Access agendas officially released by the Senate Secretariat.
+                </p>
+            </div>
+
+            <div id="publishedAgendas" class="published-agendas">
+                <div class="sessions-empty">
+                    No session agendas have been published.
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECRETARIAT NOTICES -->
+        <section class="sessions-block">
+            <div class="section-heading">
+                <span class="section-label">ANNOUNCEMENTS</span>
+                <h2>Session Notices</h2>
+                <p>
+                    Official announcements concerning Senate proceedings.
+                </p>
+            </div>
+
+            <div id="sessionNotices" class="session-notices">
+                <div class="sessions-empty">
+                    No session notices have been published.
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INFORMATION NOTICE -->
+        <section class="sessions-notice">
+            <h3>Official Publication Notice</h3>
+
+            <p>
+                Session schedules, agendas, and notices displayed on this
+                website are subject to verification by the Senate Secretariat.
+                Any changes to an announced schedule should be reflected only
+                upon official confirmation.
+            </p>
+        </section>
+
+    </div>
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+    <div class="container">
+        <p>
+            &copy; 2026 Youth for Change.
+            The Light of Youth Leadership.
+        </p>
+    </div>
+</footer>
+
+
+<script src="../js/navigation.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/sessions.js"></script>
+
+<li>
+    <a href="sessions.html"
+       class="active"
+       aria-current="page">
+        Sessions
+    </a>
+</li>
+
+<li>
+    <a href="archives.html" class="active" aria-current="page">
+        Archives
+    </a>
+</li>
+
+</body>
+</html>
